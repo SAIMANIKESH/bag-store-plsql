@@ -1,0 +1,21 @@
+-- OPTIONAL RESET SCRIPT
+-- The DROP statements below are intentionally commented out.
+-- Uncomment and execute only when you explicitly want to remove the existing schema.
+
+-- Cleanup existing Tables if any
+-- DROP TABLE bag_stock cascade constraints PURGE;
+-- DROP TABLE bags cascade constraints PURGE;
+-- DROP TABLE bag_size cascade constraints PURGE;
+-- DROP TABLE bag_color cascade constraints PURGE;
+-- DROP TABLE bag_type cascade constraints PURGE;
+-- DROP TABLE bag_brand cascade constraints PURGE;
+-- DROP TABLE bags_audit_log PURGE;
+
+-- Cleanup Records if wanted, but keep the tables intact
+-- TRUNCATE TABLE bag_stock;
+-- TRUNCATE TABLE bags;
+-- TRUNCATE TABLE bag_size;
+-- TRUNCATE TABLE bag_color;
+-- TRUNCATE TABLE bag_type; 
+-- TRUNCATE TABLE bag_brand;
+-- TRUNCATE TABLE bags_audit_log;

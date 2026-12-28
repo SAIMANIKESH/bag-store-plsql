@@ -1,0 +1,7 @@
+# Logs and local editor artifacts
+*.log
+*.trc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
