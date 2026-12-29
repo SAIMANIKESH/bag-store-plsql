@@ -23,13 +23,18 @@ bag-store-plsql/
 │   └── 04_pkg_bag_details_body.sql
 |
 ├── 04_demo/
-│   └── 01_demo_application.sql
+|   ├── 01_demo_application.sql
+│   └── demo_app_output.txt
 |
 ├── 05_validation/
 │   └── 01_validation_queries.sql
 |
 └── install.sql
 ```
+
+## Requirements
+- [Oracle Database 19c or later](https://www.oracle.com/in/database/free/)
+- [Oracle SQL Developer for VSCode Extension](https://marketplace.visualstudio.com/items?itemName=Oracle.sql-developer)
 
 ## Installation
 
