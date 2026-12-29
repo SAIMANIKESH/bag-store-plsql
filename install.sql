@@ -6,6 +6,10 @@
 *----------------------------------------------------------------------------------*/
 SET DEFINE OFF;
 
+-- STOP EXECUTION WHEN AN ERROR OCCURS
+WHENEVER OSERROR EXIT FAILURE ROLLBACK;
+WHENEVER SQLERROR EXIT FAILURE ROLLBACK;
+
 PROMPT === STEP 1: CREATE TABLES ===
 @@01_schema/01_create_tables.sql
 
@@ -29,5 +33,26 @@ PROMPT === STEP 7: CREATE PACKAGE SPECIFICATION ===
 
 PROMPT === STEP 8: CREATE PACKAGE BODY ===
 @@03_objects/04_pkg_bag_details_body.sql
+
+SHOW ERRORS PACKAGE BODY PKG_BAG_DETAILS;
+
+DECLARE
+  v_error_count NUMBER;
+BEGIN
+  SELECT COUNT(*)
+  INTO v_error_count
+  FROM USER_ERRORS
+  WHERE NAME = 'PKG_BAG_DETAILS'
+    AND TYPE LIKE 'PACKAGE%';
+    -- AND TYPE IN ('PACKAGE', 'PACKAGE BODY');
+
+  IF v_error_count > 0 THEN
+    RAISE_APPLICATION_ERROR(
+      -20001,
+      'Installation failed: Package body compilation errors detected.'
+    );
+  END IF;
+END;
+/
 
 PROMPT === INSTALLATION COMPLETED ===
