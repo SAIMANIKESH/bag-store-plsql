@@ -1,0 +1,106 @@
+===== WELCOME TO BAG STORE DEMO APPLICATION =====
+
+=== STEP 1: Available Bags by Brand ===
+
+Brand                | Types                          | Colors                         | Capacity (L)
+----------------------------------------------------------------------------------------------------------
+american tourister   | casual, laptop, school, travel | black, blue, green, grey, red  | 18, 32, 40, 60
+lenovo               | casual, laptop, office, school | black, blue, grey, red         | 18, 25, 32
+safari               | casual, laptop, school, travel | black, blue, green, grey       | 18, 32, 40, 60
+skybag               | casual, laptop, school, travel | black, blue, grey, red         | 18, 32, 40
+wildcraft            | casual, laptop, school, travel | black, blue, green, grey, red  | 18, 32, 40
+
+
+=== STEP 2: Dynamic Search (User Filters) ===
+
+📍 Search: Wildcraft + Laptop + Green color + Capacity > 25L (sorted by price ASC)
+
+🔍 Dynamic Search Results (Sorted by base_price ASC)
+Bag ID | Bag Name                  | Brand           | Type       | Color      | Capacity (L) | Price       | Stock Qty   
+-------------------------------------------------------------------------------------------------------------------------
+14     | wildcraft pro laptop 16 i | wildcraft       | laptop     | green      | 32           | 3100        | 7           
+
+✅ Found 1 bag(s) matching your filters.
+
+
+📍 Search: Travel bags + Price <= 3500 (sorted by capacity DESC)
+
+🔍 Dynamic Search Results (Sorted by capacity_litres DESC)
+Bag ID | Bag Name                  | Brand           | Type       | Color      | Capacity (L) | Price       | Stock Qty   
+-------------------------------------------------------------------------------------------------------------------------
+3      | wildcraft trek travel bac | wildcraft       | travel     | red        | 40           | 3200        | 10          
+7      | safari cabin trolley 55cm | safari          | travel     | grey       | 40           | 3500        | 5           
+31     | wildcraft overnighter 35l | wildcraft       | travel     | black      | 40           | 3000        | 9           
+20     | safari trekker backpack 5 | safari          | travel     | green      | 40           | 3400        | 10          
+29     | skybag travel duffel 40l  | skybag          | travel     | black      | 40           | 2600        | 12          
+12     | wildcraft cabin travel 40 | wildcraft       | travel     | grey       | 40           | 2800        | 9           
+
+✅ Found 6 bag(s) matching your filters.
+
+
+📍 Search: School bags only (sorted by brand name ASC)
+
+🔍 Dynamic Search Results (Sorted by brand_name ASC)
+Bag ID | Bag Name                  | Brand           | Type       | Color      | Capacity (L) | Price       | Stock Qty   
+-------------------------------------------------------------------------------------------------------------------------
+34     | american tourister colleg | american touris | school     | red        | 18           | 1750        | 18          
+32     | lenovo student backpack   | lenovo          | school     | blue       | 18           | 1400        | 16          
+21     | safari school gear 3comp  | safari          | school     | blue       | 18           | 1400        | 19          
+10     | skybag neo school backpac | skybag          | school     | red        | 18           | 1500        | 30          
+27     | skybag campus plus backpa | skybag          | school     | blue       | 18           | 1550        | 21          
+30     | skybag school pro 3comp   | skybag          | school     | grey       | 18           | 1650        | 24          
+2      | wildcraft campus school b | wildcraft       | school     | blue       | 18           | 1800        | 35          
+13     | wildcraft school plus 3co | wildcraft       | school     | black      | 18           | 1600        | 22          
+
+✅ Found 8 bag(s) matching your filters.
+
+
+📍 Search: Bags with capacity >= 40L and color is grey
+
+🔍 Dynamic Search Results (Sorted by base_price ASC)
+Bag ID | Bag Name                  | Brand           | Type       | Color      | Capacity (L) | Price       | Stock Qty   
+-------------------------------------------------------------------------------------------------------------------------
+12     | wildcraft cabin travel 40 | wildcraft       | travel     | grey       | 40           | 2800        | 9           
+7      | safari cabin trolley 55cm | safari          | travel     | grey       | 40           | 3500        | 5           
+
+✅ Found 2 bag(s) matching your filters.
+
+
+=== STEP 3: Show Tax Invoices for Purchases ===
+
+Bag ID: 14 Quantity: 2
+=== TAX INVOICE ===
+Bag Name       : wildcraft pro laptop 16 inch
+Brand          : wildcraft
+Colour         : green
+Capacity       : 32 Litres
+Size Label     : medium laptop bag
+Base Price ₹   : 3100₹
+GST ₹ (%)      : 613.8₹ (18%)
+Discount ₹ (%) : 272.8₹ (8%)
+Unit Price ₹   : 3410₹
+Quantity       : 2
+Total Price    : 6820₹
+
+
+Bag ID: 15 Quantity: 11
+=== TAX INVOICE ===
+Bag Name       : lenovo business laptop backpack
+Brand          : lenovo
+Colour         : blue
+Capacity       : 32 Litres
+Size Label     : medium laptop bag
+Base Price ₹   : 2600₹
+GST ₹ (%)      : 496.08₹ (18%)
+Discount ₹ (%) : 330.72₹ (12%)
+Unit Price ₹   : 2756₹
+Quantity       : 11
+Total Price    : 30316₹
+
+
+Error: Invalid Bag ID: 100
+
+===== END OF BAG STORE DEMO APPLICATION =====
+
+
+PL/SQL procedure successfully completed.

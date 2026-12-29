@@ -162,7 +162,6 @@ CREATE OR REPLACE PACKAGE BODY pkg_bag_details AS
     dbms_output.put_line('Colour         : ' || v_bag_record.color_name);
     dbms_output.put_line('Capacity       : ' || v_bag_record.capacity_litres || ' Litres');
     dbms_output.put_line('Size Label     : ' || v_bag_record.size_label || ' bag');
-    dbms_output.put_line('Quantity       : ' || p_quantity);
     dbms_output.put_line('Base Price ₹   : ' || v_bag_record.base_price || '₹');
     dbms_output.put_line('GST ₹ (%)      : ' || v_unit_price * NVL(v_bag_record.gst_rate, 0) / 100 
       || '₹ (' || NVL(v_bag_record.gst_rate, 0) || '%)');
@@ -171,6 +170,7 @@ CREATE OR REPLACE PACKAGE BODY pkg_bag_details AS
       || '₹ (' || NVL(v_bag_record.discount_percent, 0) || '%)');
     
     dbms_output.put_line('Unit Price ₹   : ' || v_unit_price || '₹');  
+    dbms_output.put_line('Quantity       : ' || p_quantity);
     dbms_output.put_line('Total Price    : ' || v_unit_price * p_quantity || '₹');
 
     UPDATE bag_stock 
